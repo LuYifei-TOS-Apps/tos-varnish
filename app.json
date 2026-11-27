@@ -1,0 +1,26 @@
+{
+  "id": "varnish",
+  "recipe": "varnish-v1",
+  "version": "9.1.0.2",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-varnish#readme",
+  "official": "https://www.varnish-cache.org/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Varnish Cache",
+      "auth": "Varnish contributors",
+      "descript": "Cache HTTP responses from a configured upstream service.",
+      "important": "The cache listens on NAS loopback port 19563. Set your upstream URL in the app data directory.",
+      "release_note": "Initial TOS package using the Varnish 9.1.0-2 image."
+    },
+    "zh-cn": {
+      "name": "Varnish Cache",
+      "auth": "Varnish 贡献者",
+      "descript": "缓存指定上游服务的 HTTP 响应。",
+      "important": "缓存监听 NAS 回环端口 19563。在应用数据目录配置上游 URL。",
+      "release_note": "基于 Varnish 9.1.0-2 镜像的首个 TOS 安装包。"
+    }
+  }
+}
